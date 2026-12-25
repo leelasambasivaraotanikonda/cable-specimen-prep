@@ -1,6 +1,8 @@
 # cable-specimen-prep
 Arduino Uno simulation in Wokwi of an automated cable specimen preparation system with selectable length, diameter-based blade control, lid interlock and emergency stop. 
 # Automated Cable Specimen Preparation System (Simulation)
+## Live Simulation
+[Run it on Wokwi] https://wokwi.com/projects/484358176099175425
 
 A Wokwi simulation based on SIH 2026 Problem Statement 26030. It is a concept demo, not an IS-compliant machine.
 
